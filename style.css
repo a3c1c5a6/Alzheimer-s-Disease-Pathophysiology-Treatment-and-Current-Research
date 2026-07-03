@@ -1,0 +1,196 @@
+html{
+scroll-behavior:smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #F4F6F8;
+    color: #1E293B;
+    line-height: 1.8;
+}
+
+.dark { background: #0F172A; color: #F8FAFC; }
+
+#loader{
+position:fixed;
+inset:0;
+background:#0F172A;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.loader-circle{
+width:60px;
+height:60px;
+border:5px solid white;
+border-top:5px solid transparent;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+to{transform:rotate(360deg);}
+}
+
+#progress-bar{
+position:fixed;
+top:0;
+left:0;
+height:4px;
+width:0%;
+background:#64748B;
+z-index:99999;
+}
+
+header {
+    background: linear-gradient(135deg, #111827, #1E293B, #334155);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.logo { width:120px; }
+
+.faculty {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.subtitle { color:#CBD5E1; }
+
+.glass {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.student-box {
+    width: 65%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 18px;
+    text-align: center;
+}
+
+.glass-nav{
+background:rgba(51,65,85,0.75);
+backdrop-filter:blur(16px);
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding:8px 14px;
+    border-radius:8px;
+}
+
+nav a.active{
+background:rgba(255,255,255,0.18);
+}
+
+section {
+    background: #F8FBFF;
+    margin: 25px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 28px rgba(15,23,42,0.08);
+}
+
+.dark section { background:#243447; }
+
+.fade-section{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+
+.fade-section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.info-card,.research-card{
+background:#F4F8FC;
+padding:22px;
+margin:20px 0;
+border-radius:16px;
+border-left:5px solid #334155;
+transition:all .3s ease;
+}
+
+.dark .info-card,.dark .research-card{
+background:#3B4A5E;
+}
+
+.info-card:hover,.research-card:hover{
+transform:translateY(-6px);
+}
+
+.brain-images{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.brain-images img{
+width:250px;
+transition:.35s;
+}
+
+.brain-images img:hover{
+transform:scale(1.05);
+}
+
+#words{
+background:#E2E8F0;
+padding:20px;
+border-radius:12px;
+font-size:22px;
+font-weight:bold;
+text-align:center;
+}
+
+#quiz{display:none;margin-top:20px;}
+
+textarea{
+width:100%;
+height:100px;
+padding:12px;
+border-radius:10px;
+}
+
+button{
+padding:12px 24px;
+background:#111827;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+footer{
+background:#0B1120;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+@media(max-width:768px){
+.student-box{width:90%;}
+nav a{display:block;margin:10px;}
+.brain-images img{width:180px;}
+}

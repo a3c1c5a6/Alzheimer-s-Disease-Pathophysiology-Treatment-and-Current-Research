@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alzheimer's Disease Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-circle"></div>
+</div>
+
+<div id="progress-bar"></div>
+
+<header>
+    <img src="iums-logo.png" alt="IUMS Logo" class="logo">
+
+    <p class="faculty">School of Medicine</p>
+
+    <h1>Alzheimer’s Disease: Pathophysiology, Treatment, and Current Research</h1>
+
+    <p class="subtitle">Medical Terminology Project</p>
+
+    <div class="student-box glass">
+        <p><strong>Student Name:</strong> Fatemeh Akbari</p>
+        <p><strong>Field of Study:</strong> Medicine</p>
+        <p><strong>Faculty:</strong> School of Medicine</p>
+        <p><strong>University:</strong> Iran University of Medical Sciences (IUMS)</p>
+        <p><strong>Course Title:</strong> English for Medical Sciences I (Medical Terminology)</p>
+        <p><strong>Instructor:</strong> Dr. Ehsanzadeh</p>
+        <p><strong>Academic Semester:</strong> Fall 2024 (Bahman 1403 Entry)</p>
+        <p><strong>Submission Date:</strong> 1405</p>
+        <p><strong>Student Email:</strong> fatemehakbari0044@gmail.com</p>
+    </div>
+
+    <button onclick="toggleDark()">Toggle Theme</button>
+</header>
+
+<nav class="glass-nav">
+    <a href="#intro">Introduction</a>
+    <a href="#treatment">Treatment</a>
+    <a href="#research">Research</a>
+    <a href="#memory">Memory Test</a>
+    <a href="#references">References</a>
+    <a href="#ack">Acknowledgment</a>
+</nav>
+
+<section id="intro" class="fade-section">
+<h2>Introduction</h2>
+
+<p class="opening-text">
+Alzheimer’s disease is one of the most significant neurodegenerative disorders affecting millions of people worldwide. It progressively impairs memory and cognition and remains one of the greatest challenges in modern medicine.
+</p>
+
+<div class="info-card"><h3>Definition</h3><p>Alzheimer’s disease (AD) is a chronic and progressive neurodegenerative disorder and the most common cause of dementia worldwide. It mainly affects older adults and progressively impairs memory, cognitive function, and behavior.</p></div>
+
+<div class="info-card"><h3>Main Cause</h3><p>The exact cause remains unclear, but it is associated with beta-amyloid plaques and tau protein tangles. These abnormal proteins disrupt communication between neurons and eventually lead to cell death.</p></div>
+
+<div class="info-card"><h3>Symptoms</h3><p>The disease typically begins with mild memory loss, confusion, and difficulty remembering names. Later, severe cognitive decline and personality changes may occur.</p></div>
+
+<div class="info-card"><h3>Complications</h3><p>In advanced stages, Alzheimer’s disease may lead to malnutrition, dehydration, infections, injuries, and aspiration pneumonia.</p></div>
+
+<div class="brain-images">
+<div>
+<h3>Healthy Brain</h3>
+<img src="healthy-brain.png" alt="Healthy Brain">
+</div>
+
+<div>
+<h3>Alzheimer Brain</h3>
+<img src="alz-brain.png" alt="Alzheimer Brain">
+</div>
+</div>
+</section>
+
+<section id="treatment" class="fade-section">
+<h2>Treatment</h2>
+
+<div class="info-card"><h3>Pharmacological Treatment</h3><p>There is currently no cure, but drugs like Donepezil, Rivastigmine, and Galantamine can help manage symptoms.</p></div>
+
+<div class="info-card"><h3>Memantine Therapy</h3><p>Memantine is used for moderate to severe Alzheimer’s disease and helps improve cognitive function.</p></div>
+
+<div class="info-card"><h3>Non-pharmacological Treatment</h3><p>Exercise, a healthy diet, mental stimulation, and social interaction may improve quality of life and delay cognitive decline.</p></div>
+
+<div class="info-card"><h3>Supportive Care</h3><p>Family and professional healthcare support is essential for maintaining patient safety and emotional well-being.</p></div>
+</section>
+
+<section id="research" class="fade-section">
+<h2>Recent Advances in Research (2023–2025)</h2>
+
+<div class="research-card"><h3>1. Lecanemab (Most Important)</h3><p>Lecanemab is currently one of the most significant breakthroughs in Alzheimer’s research. It directly targets beta-amyloid plaques and slows cognitive decline in early-stage patients.</p><ul><li><strong>van Dyck CH et al. (2023, NEJM)</strong> — Reduced amyloid plaques and slowed disease progression by 27%.</li></ul></div>
+
+<div class="research-card"><h3>2. Donanemab</h3><p>Donanemab is another monoclonal antibody targeting amyloid plaques and has shown strong clinical benefits.</p><ul><li><strong>Sims JR et al. (2023, JAMA)</strong> — Improved cognitive and functional outcomes.</li></ul></div>
+
+<div class="research-card"><h3>3. Anti-tau Therapy</h3><p>Since tau proteins are closely related to neuron death, anti-tau therapies aim to prevent abnormal tau spread. These therapies are considered one of the future directions of Alzheimer’s treatment.</p><ul><li><strong>Yale Medicine Clinical Trial (2024–2025)</strong> — BMS-986446 is under investigation.</li></ul></div>
+
+<div class="research-card"><h3>4. ABvac40 Vaccine</h3><p>This experimental vaccine stimulates the immune system against amyloid-beta 40 and may offer long-term prevention.</p><ul><li><strong>Pascual-Lucas M et al. (2025)</strong> — Showed good safety and immune response.</li></ul></div>
+
+<div class="research-card"><h3>5. Artificial Intelligence-Based Diagnosis</h3><p>Artificial intelligence may help detect Alzheimer’s disease earlier using MRI scans, speech analysis, and predictive algorithms. Early diagnosis can significantly improve patient management.</p><ul><li><strong>National Institute on Aging (2024–2025)</strong> — AI improves early detection and risk prediction.</li></ul></div>
+</section>
+
+<section id="memory" class="fade-section">
+<h2>Memory Test</h2>
+<p>Memorize these words:</p>
+
+<div id="words">Apple - River - Book - Chair - Flower</div>
+<button onclick="startTest()">Start Test</button>
+
+<div id="quiz">
+<textarea id="answer" placeholder="Type the words you remember here..."></textarea>
+<button onclick="checkMemory()">Submit</button>
+</div>
+
+<p id="result"></p>
+</section>
+
+<section id="references" class="fade-section">
+<h2>References</h2>
+<ol>
+<li>World Health Organization. (2024). Dementia Fact Sheet.</li>
+<li>National Institute on Aging. (2024). Alzheimer’s Disease Fact Sheet.</li>
+<li>Medical Terminology Textbook. Chapter 7.</li>
+<li>van Dyck, C. H., et al. (2023). Lecanemab in Early Alzheimer’s Disease. New England Journal of Medicine.</li>
+<li>Sims, J. R., et al. (2023). Donanemab in Early Symptomatic Alzheimer Disease. JAMA.</li>
+<li>Nature Reviews Neurology. (2025). Advances in Alzheimer’s Research.</li>
+<li>Yale Medicine Clinical Trial. (2025). BMS-986446 Study.</li>
+<li>Pascual-Lucas, M., et al. (2025). ABvac40 Vaccine Trial. Alzheimer’s & Dementia.</li>
+</ol>
+</section>
+
+<section id="ack" class="fade-section">
+<h2>Acknowledgment</h2>
+<p>
+Thank you for taking the time to read and explore this project. Awareness and understanding of Alzheimer’s disease are essential steps toward improving patient care, supporting families, and encouraging scientific progress. Every effort to better understand this disease contributes to a healthier future for humanity.
+</p>
+
+<blockquote>
+“The greatest challenge in Alzheimer’s disease is not only treatment, but understanding.”
+</blockquote>
+</section>
+
+<footer>
+Academic Project by <em>Fatemeh Akbari</em> | Iran University of Medical Sciences
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
